@@ -1,0 +1,5 @@
+{
+  "repoPath": "/path/to/your/repo",
+  "reportsDir": "./reports",
+  "prompt": "what did i do this week"
+}

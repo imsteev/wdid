@@ -1,0 +1,16 @@
+{
+  "name": "wdid",
+  "version": "1.0.0",
+  "description": "Weekly activity report generator using Claude Code",
+  "type": "module",
+  "scripts": {
+    "generate": "bun run src/index.ts",
+    "install-cron": "bash install-cron.sh"
+  },
+  "keywords": ["claude", "reports", "git", "activity"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}

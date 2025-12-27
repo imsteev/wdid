@@ -1,0 +1,5 @@
+node_modules/
+reports/
+logs/
+config.json
+.DS_Store
